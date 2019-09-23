@@ -2,7 +2,7 @@
 # *  How to setup Gitbash (Git CLI) in local Laptop:
 
 ## 1. Software Installation 
-Install "GitHub Desktop" from Travelers Sofware Center
+Install "GitHub Desktop", appropriate OS version.
 
 ## 2. Software Configuration
 
@@ -40,9 +40,9 @@ The Public and Private keys for GitHub need to be generated with your Travelers 
 
 `[user]`
 
-        `name = sbasu5`
+        `name = sbasuXXXX`
 
-        `email = sbasu5@travelers.com`
+        `email = sbasuXXXX@YYYYYYY.com`
 
 `[http]`
 
@@ -63,13 +63,13 @@ Following are steps:
 
 `///////////////// Download the repository`
 
-`$ git clone https://github.prodlb.travp.net/bi/cf_bi_maas_router.git`
+`$ git clone https://github.com/007sanjib/my-test.git`
 
 `///////////////// Verification after clone`
 
 `$ dir -l`
 
-`$ cd cf_bi_maas_router/`
+`$ cd my-test/`
 
 `$ git status`
 
