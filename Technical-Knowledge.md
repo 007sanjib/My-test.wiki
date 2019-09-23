@@ -14,7 +14,7 @@ The Public and Private keys for GitHub need to be generated with your Travelers 
 
 `////////////////// Inside GitBash command promt`
 
-`$ ssh-keygen -t rsa -b 4096 -C "sbasu5@travelers.com"`
+`$ ssh-keygen -t rsa -b 4096 -C "sbasuXXXX@YYYYYYY.com"`
 
 `$ copy ~/.ssh/id_rsa/* ./0-keys`
 
