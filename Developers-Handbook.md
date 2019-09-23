@@ -4,11 +4,11 @@
 
 ## Check out (download) Code from Git Repo
 
-1. Please follow the installation of Git Bash (GIT CLI) [GIT Bash initial configuration](https://github.com/007sanjib/my-test/wiki/technical-knowledge)
+1. Please follow the installation of Git Bash (GIT CLI) [GIT Bash initial configuration](https://github.com/007sanjib/My-test/wiki/technical-knowledge)
 
 2. Please refer following diagram:
 
-[Conceptual Diagram on Git repositories and branches](https://github.com/007/mytest/blob/master/files/Conceptual-diagram-on-Git-Repo.pdf "Git Repo")
+[Conceptual Diagram on Git repositories and branches](https://github.com/007sanjib/My-test/blob/master/files/Relations-between-Github-branches..jpg "Git Branches")
 
 
 In Git Bash, please follow the steps 
