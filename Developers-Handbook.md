@@ -4,20 +4,20 @@
 
 ## Check out (download) Code from Git Repo
 
-1. Please follow the installation of Git Bash (GIT CLI) [GIT Bash initial configuration](https://github.prodlb.travp.net/bi/cf_bi_maas_router/wiki/technical-knowledge)
+1. Please follow the installation of Git Bash (GIT CLI) [GIT Bash initial configuration](https://github.com/007sanjib/my-test/wiki/technical-knowledge)
 
 2. Please refer following diagram:
 
-[Conceptual Diagram on Git repositories and branches](https://github.prodlb.travp.net/bi/cf_bi_maas_router/blob/master/files/Conceptual-diagram-on-Git-Repo.pdf "Git Repo")
+[Conceptual Diagram on Git repositories and branches](https://github.com/007/mytest/blob/master/files/Conceptual-diagram-on-Git-Repo.pdf "Git Repo")
 
 
 In Git Bash, please follow the steps 
 ****
-`$ cd /c/Sanjib/Workspace_Github/cf_bi_maas_router`
+`$ cd /c/Sanjib/Workspace_Github/my-test`
 `###### please use your workspace folder`
 
 `$ git init`
-`###### Reinitialized existing Git repository in C:/Sanjib/Workspace_Github/cf_bi_maas_router/.git/`
+`###### Reinitialized existing Git repository in C:/Sanjib/Workspace_Github/my-test/.git/`
 
 `$ git checkout -b develop`
 `###### Create local branch called develop. The option -b in the command wont be required once the local branch is created for the first time, then this command will help to switch branch.` 
@@ -50,14 +50,14 @@ In Git Bash, please follow the steps
 1. Please make sure your local code is compiling and running as expected.
 2. Open Git Bash and follow the commands below
 
-`$ cd /c/Sanjib/Workspace_Github/cf_bi_maas_router`
+`$ cd /c/Sanjib/Workspace_Github/my-test`
 `###### please use your workspace folder`
 
 `$ git init`
-`###### Reinitialized existing Git repository in C:/Sanjib/Workspace_Github/cf_bi_maas_router/.git/`
+`###### Reinitialized existing Git repository in C:/Sanjib/Workspace_Github/my-test/.git/`
 
-`$ git checkout <trv-id->-myFeature`
-`###### Switch to local branch called <trv-id->-myFeature.` 
+`$ git checkout <id->-myFeature`
+`###### Switch to local branch called <id->-myFeature.` 
 
 `$ git add .`
 `###### adds all changed files to local repository`
@@ -66,26 +66,26 @@ In Git Bash, please follow the steps
 `###### check that if your local branch is up to date. See the possible merges and differences between file-system and local Git Repo.`
 
 `$ git pull`
-`###### fetch and merge all changed files from remote branch origin/<trv-id->-myFeature to local repository branch <trv-id->-myFeature`
+`###### fetch and merge all changed files from remote branch origin/<id->-myFeature to local repository branch <id>-myFeature`
 
 **PLEASE COMPILE AND TEST IN DEVELOPER's LOCAL AGAIN.**
 
 `$ git commit -m "This comment describes the changes I am committing to local repository"`
-`###### commits all changed files to local repository branch <trv-id->-myFeature.`
+`###### commits all changed files to local repository branch <id>-myFeature.`
 
-`$ git push origin <trv-id->-myFeature `
-`###### pushes all changes files to remote repository branch <trv-id->-myFeature. This will save a merged copy of your code remotely`
+`$ git push origin <id>-myFeature `
+`###### pushes all changes files to remote repository branch <id->-myFeature. This will save a merged copy of your code remotely`
 
 3. Please login to Gihub repository through web browser. You should be able to see last commit in your branch (remote).
 
-4. Please click Pull Request, and select merge from branch "<trv-id->-myFeature" to branch "develop". You can assign the request to yourself and complete. If any other developer has committed code into branch "develop" meanwhile, you would see merge difference and would be able to resolve through web UI. If in doubt, please pull the "develop" branch in your local and test again.
+4. Please click Pull Request, and select merge from branch "<id>-myFeature" to branch "develop". You can assign the request to yourself and complete. If any other developer has committed code into branch "develop" meanwhile, you would see merge difference and would be able to resolve through web UI. If in doubt, please pull the "develop" branch in your local and test again.
 
-5. Please click Pull Request, and select merge from branch "develop" to branch "release-pipeline-1.0". Please assign the request to SCM co-ordinator such as "sbasu5@travelers.com", and inform to kick off DevOps pipeline. 
+5. Please click Pull Request, and select merge from branch "develop" to branch "release-pipeline-1.0". Please assign the request to SCM co-ordinator such as "sbasuXXXX@YYYYYYY.com", and inform to kick off DevOps pipeline. 
   
 
 # What are Git Branches present 
 
-https://github.prodlb.travp.net/bi/cf_bi_maas_router/branches
+https://github.prodlb.travp.net/007sanjib/my-test/branches
 
 ## master : 
 The tested Code that was last deployed in Production. This would help create a hotfix branch for Production bug-fix.
