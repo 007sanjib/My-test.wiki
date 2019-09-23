@@ -30,7 +30,7 @@ The Public and Private keys for GitHub need to be generated with your Travelers 
 
 `///////////////// Testing Connection`
 
-`$ ssh -T -v git@github.prodlb.travp.net`
+`$ ssh -T -v git@github.com`
 
 `///////////////// Editing configuration file with vi editor. Alternatively, try notepad`
 
