@@ -37,3 +37,12 @@ db.getCollection('cphsd_metrics_config').find({  "job_name":  {$regex:"CMP"} })
 
 db.getCollection('cphsd_metrics_config').find({  "job_name":  {$regex:"TCX NA monitor"} })   
 job_id : a1f639c780e04f84bb86159969b893a8
+
+
+CONNDEV - mongodb://MaaS_Admin:mwwijJEI@krh60649.travp.net:27017,krh60650.travp.net:27017,krh60653.travp.net:27017/MaaS_Logging_Dev?replicaSet=rs0&readPreference=secondary
+ 
+CONNTEST - mongodb://MaaS_Admin:qvyaC8Ja@krh60649.travp.net:27017,krh60650.travp.net:27017,krh60653.travp.net:27017/MaaS_Logging_Test?replicaSet=rs0&readPreference=secondary
+ 
+CONNMO - mongodb://MaaS_Admin:uFwQk6RJ@kmop0041.travp.net:27017,kmop0042.travp.net:27017,kmop0043.travp.net:27017/MaaS_Logging_MO?replicaSet=QA_Perf&readPreference=secondary
+ 
+CONNPROD - mongodb://MaaS_Admin:nYZx5NVT@k0002061.travp.net:27017,k0002062.travp.net:27017,k0002063.travp.net:27017,tfxeopu4.travp.net:27017,tfxeopu5.travp.net:27017,tfxeopu6.travp.net:27017/MaaS_Logging_Prod?replicaSet=prodRS1&readPreference=secondary
