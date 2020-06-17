@@ -39,6 +39,8 @@ db.getCollection('cphsd_metrics_config').find({  "job_name":  {$regex:"TCX NA mo
 job_id : a1f639c780e04f84bb86159969b893a8
 
 
+db.getCollectionNames()
+
 CONNDEV - mongodb://MaaS_Admin:mwwijJEI@krh60649.travp.net:27017,krh60650.travp.net:27017,krh60653.travp.net:27017/MaaS_Logging_Dev?replicaSet=rs0&readPreference=secondary
  
 CONNTEST - mongodb://MaaS_Admin:qvyaC8Ja@krh60649.travp.net:27017,krh60650.travp.net:27017,krh60653.travp.net:27017/MaaS_Logging_Test?replicaSet=rs0&readPreference=secondary
